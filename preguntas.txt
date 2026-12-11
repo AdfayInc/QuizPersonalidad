@@ -1,0 +1,49 @@
+¿QUÉ PAN MEXICANO ERES?
+=======================
+
+Cada respuesta suma 1 punto al pan que está entre corchetes.
+Al final gana el pan con más puntos.
+Si quedan empatados (2, 2), gana el pan de la última respuesta.
+
+
+PREGUNTAS
+---------
+
+Pregunta 1: Es domingo en la mañana, ¿qué haces?
+  1) Torta en mano y a hacer mandados          [Bolillo]
+  2) Chocolate caliente y platicar en familia   [Concha]
+  3) Voy al tianguis a ver qué encuentro        [Cocol]
+
+Pregunta 2: ¿Cómo te describen tus amigos?
+  1) El más dulce y alegre del grupo            [Concha]
+  2) El auténtico, no cambia por nadie          [Cocol]
+  3) El que siempre está cuando lo necesitan    [Bolillo]
+
+Pregunta 3: Hay un problema en el grupo, ¿qué haces?
+  1) Lo resuelvo rápido y seguimos              [Bolillo]
+  2) Digo lo que pienso, aunque no guste        [Cocol]
+  3) Hago reír a todos para calmar los ánimos   [Concha]
+
+Pregunta 4: ¿Cuál es tu plan ideal para un viernes en la noche?
+  1) Ir a una peña a escuchar música tradicional          [Cocol]
+  2) Noche de pelis con pan dulce y cobijas               [Concha]
+  3) Ayudar a un amigo con su mudanza y luego unos tacos  [Bolillo]
+
+
+RESULTADOS
+----------
+
+Bolillo   (imagen: Images/bolillo.png)
+  ¡Eres un Bolillo!
+  Sencillo, confiable y vas con todo: en torta, con frijoles o solito.
+  Siempre estás ahí cuando te necesitan... hasta para el susto.
+
+Concha    (imagen: Images/concha.png)
+  ¡Eres una Concha!
+  Dulce, alegre y el favorito de todos. Llegas con estilo y alegras
+  cualquier merienda con un chocolate caliente.
+
+Cocol     (imagen: Images/cocol.png)
+  ¡Eres un Cocol!
+  Tradicional y con carácter, con tu toque de anís y piloncillo.
+  No eres para todos, pero quien te conoce no te cambia por nada.
