@@ -26,4 +26,5 @@ RESULTADOS = {
         "Tradicional y con carácter, con tu toque de anís y piloncillo. "
         "No eres para todos, pero quien te conoce no te cambia por nada.",
         "cocol.png"
-    )
+    )}
+
